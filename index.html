@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI開発サービス | あなたのアイデアをAIで形に</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header id="header">
+    <nav class="nav">
+      <div class="nav-logo">
+        <span class="logo-text">AI<span class="logo-accent">Dev</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#services">サービス</a></li>
+        <li><a href="#portfolio">制作事例</a></li>
+        <li><a href="#process">制作の流れ</a></li>
+        <li><a href="#pricing">料金</a></li>
+        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#services">サービス</a></li>
+        <li><a href="#portfolio">制作事例</a></li>
+        <li><a href="#process">制作の流れ</a></li>
+        <li><a href="#pricing">料金</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <p class="hero-label">AIであなたのアイデアを実現する</p>
+      <h1 class="hero-title">
+        アプリ・ツール・Webサイトを<br>
+        <span class="highlight">AIの力で</span>素早く作ります
+      </h1>
+      <p class="hero-desc">
+        ビジネスの課題を解決するWebアプリ、業務効率化ツール、<br class="pc-only">
+        集客ホームページまで。AIを活用して、高品質・短納期・リーズナブルに。
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">無料で相談する</a>
+        <a href="#portfolio" class="btn btn-outline">制作事例を見る</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">30+</span>
+          <span class="stat-label">制作実績</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3日〜</span>
+          <span class="stat-label">最短納期</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">顧客満足度</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- サービスセクション -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">SERVICES</p>
+        <h2 class="section-title">できること</h2>
+        <p class="section-desc">AIを活用したフルスタック開発。アイデアから実装まで一気通貫で対応します。</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+          </div>
+          <h3>アプリ開発</h3>
+          <p>iOSアプリ・Androidアプリ・PWAアプリ。ビジネスを加速するモバイルアプリを短期間で開発します。</p>
+          <ul class="service-tags">
+            <li>iOS / Android</li>
+            <li>PWA</li>
+            <li>React Native</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Webアプリ開発</h3>
+          <p>予約システム・管理ツール・ECサイトなど、ブラウザで動くWebアプリケーションを構築します。</p>
+          <ul class="service-tags">
+            <li>React / Next.js</li>
+            <li>管理システム</li>
+            <li>予約・EC</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>業務効率化ツール</h3>
+          <p>繰り返し作業の自動化、データ分析ダッシュボード、社内ツールの開発で生産性を向上します。</p>
+          <ul class="service-tags">
+            <li>自動化</li>
+            <li>ダッシュボード</li>
+            <li>API連携</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3>ホームページ制作</h3>
+          <p>集客・採用・ブランディングに効果的なコーポレートサイト・ランディングページを制作します。</p>
+          <ul class="service-tags">
+            <li>LP制作</li>
+            <li>コーポレート</li>
+            <li>SEO対策</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3>AIチャットボット</h3>
+          <p>ChatGPTなどの最新AIを組み込んだカスタムチャットボット・FAQシステムを構築します。</p>
+          <ul class="service-tags">
+            <li>ChatGPT連携</li>
+            <li>FAQ自動化</li>
+            <li>カスタムAI</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>データ分析・可視化</h3>
+          <p>売上データ・顧客データを分析し、意思決定を助けるダッシュボードやレポートを作成します。</p>
+          <ul class="service-tags">
+            <li>データ分析</li>
+            <li>グラフ・BIツール</li>
+            <li>レポート自動化</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作事例セクション -->
+  <section id="portfolio" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">PORTFOLIO</p>
+        <h2 class="section-title">制作事例</h2>
+        <p class="section-desc">これまでに手がけた主な制作実績をご紹介します。</p>
+      </div>
+      <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="web">Webアプリ</button>
+        <button class="filter-btn" data-filter="app">アプリ</button>
+        <button class="filter-btn" data-filter="tool">ツール</button>
+        <button class="filter-btn" data-filter="hp">ホームページ</button>
+      </div>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img">
+            <div class="portfolio-img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="12" cy="15" r="2"/></svg>
+              <span>画像を追加予定</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Webアプリ</span>
+            <h3>飲食店向け予約管理システム</h3>
+            <p>顧客の予約受付・管理・リマインドを自動化するシステム。LINE連携で通知を送信。</p>
+            <div class="portfolio-tech">
+              <span>Next.js</span><span>LINE API</span><span>Supabase</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="tool">
+          <div class="portfolio-img">
+            <div class="portfolio-img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="12" cy="15" r="2"/></svg>
+              <span>画像を追加予定</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">業務ツール</span>
+            <h3>AI議事録自動生成ツール</h3>
+            <p>会議音声を録音してAIが自動で議事録を生成。要約・タスク抽出まで自動化。</p>
+            <div class="portfolio-tech">
+              <span>Python</span><span>Whisper</span><span>GPT-4</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="hp">
+          <div class="portfolio-img">
+            <div class="portfolio-img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="12" cy="15" r="2"/></svg>
+              <span>画像を追加予定</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">ホームページ</span>
+            <h3>飲食店コーポレートサイト</h3>
+            <p>メニュー・アクセス・採用情報を掲載したコーポレートサイト。スマホ対応。</p>
+            <div class="portfolio-tech">
+              <span>HTML/CSS</span><span>JavaScript</span><span>SEO</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="app">
+          <div class="portfolio-img">
+            <div class="portfolio-img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="12" cy="15" r="2"/></svg>
+              <span>画像を追加予定</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">アプリ</span>
+            <h3>健康管理アプリ</h3>
+            <p>食事・運動・睡眠を記録してAIがアドバイスを提供するヘルスケアアプリ。</p>
+            <div class="portfolio-tech">
+              <span>React Native</span><span>Firebase</span><span>AI分析</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img">
+            <div class="portfolio-img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="12" cy="15" r="2"/></svg>
+              <span>画像を追加予定</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Webアプリ</span>
+            <h3>社内ナレッジ管理システム</h3>
+            <p>社内の知識・マニュアルをAI検索で瞬時に見つけられる社内Wikiシステム。</p>
+            <div class="portfolio-tech">
+              <span>Vue.js</span><span>Elasticsearch</span><span>Claude AI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="tool">
+          <div class="portfolio-img">
+            <div class="portfolio-img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="12" cy="15" r="2"/></svg>
+              <span>画像を追加予定</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">業務ツール</span>
+            <h3>在庫管理ダッシュボード</h3>
+            <p>リアルタイム在庫確認・発注アラート・売上分析を一画面で管理。</p>
+            <div class="portfolio-tech">
+              <span>React</span><span>Chart.js</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作の流れセクション -->
+  <section id="process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">PROCESS</p>
+        <h2 class="section-title">制作の流れ</h2>
+        <p class="section-desc">ご相談から納品まで、丁寧にサポートします。</p>
+      </div>
+      <div class="process-list">
+        <div class="process-item">
+          <div class="process-num">01</div>
+          <div class="process-body">
+            <h3>無料ヒアリング</h3>
+            <p>まずはお気軽にご相談ください。作りたいもの・解決したい課題をお聞きし、最適な方向性をご提案します。オンライン（Zoom等）または対面で対応可能です。</p>
+            <span class="process-time">所要時間：30〜60分</span>
+          </div>
+          <div class="process-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">02</div>
+          <div class="process-body">
+            <h3>要件定義・お見積り</h3>
+            <p>ヒアリング内容をもとに、機能・デザイン・納期・費用のご提案書をお送りします。ご納得いただけるまで内容のすり合わせを行います。</p>
+            <span class="process-time">目安：2〜3営業日</span>
+          </div>
+          <div class="process-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">03</div>
+          <div class="process-body">
+            <h3>デザイン・プロトタイプ確認</h3>
+            <p>画面デザインや動作イメージをご確認いただきます。この段階でご要望の変更・追加も対応可能です。方向性が決まったら開発に進みます。</p>
+            <span class="process-time">目安：3〜5営業日</span>
+          </div>
+          <div class="process-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">04</div>
+          <div class="process-body">
+            <h3>開発・テスト</h3>
+            <p>AIを活用した高速開発で、スピーディーに実装します。定期的に進捗を共有し、ご確認いただきながら進めます。品質チェックも徹底して行います。</p>
+            <span class="process-time">目安：1〜4週間（規模による）</span>
+          </div>
+          <div class="process-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">05</div>
+          <div class="process-body">
+            <h3>納品・リリース</h3>
+            <p>最終確認後、本番環境へのリリースをサポートします。操作マニュアルもご提供。納品後も一定期間のサポートを行います。</p>
+            <span class="process-time">アフターサポート：1ヶ月間無償</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 料金セクション -->
+  <section id="pricing" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">PRICING</p>
+        <h2 class="section-title">料金プラン</h2>
+        <p class="section-desc">プロジェクトの規模に合わせて最適なプランをお選びください。<br>すべて税込価格です。</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <p class="pricing-plan">ライト</p>
+            <div class="pricing-price">
+              <span class="price-from">¥</span>
+              <span class="price-num">30,000</span>
+              <span class="price-unit">〜</span>
+            </div>
+            <p class="pricing-sub">シンプルなWebサイト・LP向け</p>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> LP・ホームページ（5ページ以内）</li>
+            <li><span class="check">✓</span> スマートフォン対応</li>
+            <li><span class="check">✓</span> お問い合わせフォーム</li>
+            <li><span class="check">✓</span> 納期：1〜2週間</li>
+            <li><span class="check">✓</span> 1ヶ月無償サポート</li>
+            <li class="disabled"><span>✗</span> 管理機能</li>
+            <li class="disabled"><span>✗</span> ログイン機能</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">相談する</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">人気</div>
+          <div class="pricing-header">
+            <p class="pricing-plan">スタンダード</p>
+            <div class="pricing-price">
+              <span class="price-from">¥</span>
+              <span class="price-num">100,000</span>
+              <span class="price-unit">〜</span>
+            </div>
+            <p class="pricing-sub">Webアプリ・業務ツール向け</p>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Webアプリ・業務ツール</li>
+            <li><span class="check">✓</span> 管理画面付き</li>
+            <li><span class="check">✓</span> ログイン・認証機能</span></li>
+            <li><span class="check">✓</span> データベース設計・構築</li>
+            <li><span class="check">✓</span> 納期：2〜4週間</li>
+            <li><span class="check">✓</span> 2ヶ月無償サポート</li>
+            <li><span class="check">✓</span> API連携（1つ）</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block">相談する</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <p class="pricing-plan">プレミアム</p>
+            <div class="pricing-price">
+              <span class="price-from">¥</span>
+              <span class="price-num">300,000</span>
+              <span class="price-unit">〜</span>
+            </div>
+            <p class="pricing-sub">大規模アプリ・複雑システム向け</p>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> 大規模Webアプリ・モバイルアプリ</li>
+            <li><span class="check">✓</span> AI機能統合</li>
+            <li><span class="check">✓</span> 複数API連携</li>
+            <li><span class="check">✓</span> 詳細分析・レポート機能</li>
+            <li><span class="check">✓</span> 納期：1〜2ヶ月</li>
+            <li><span class="check">✓</span> 3ヶ月無償サポート</li>
+            <li><span class="check">✓</span> 運用・保守プラン相談可</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">相談する</a>
+        </div>
+      </div>
+      <p class="pricing-note">
+        ※ 料金はプロジェクトの内容・規模によって変わります。まずはお気軽にご相談ください。<br>
+        ※ 月額保守・運用プランも別途ご用意しています。
+      </p>
+    </div>
+  </section>
+
+  <!-- お問い合わせセクション -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">CONTACT</p>
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="section-desc">まずはお気軽にご相談ください。<br>24時間以内にご返信いたします。</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">電話</p>
+              <p class="contact-value">対応時間：平日 9:00〜18:00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">メール</p>
+              <p class="contact-value">24時間受付・翌営業日以内に返信</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">オンライン相談</p>
+              <p class="contact-value">Zoom / Google Meet 対応</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">お名前 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+            </div>
+            <div class="form-group">
+              <label for="company">会社名・屋号</label>
+              <input type="text" id="company" name="company" placeholder="株式会社○○">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">メールアドレス <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="service">ご相談内容</label>
+            <select id="service" name="service">
+              <option value="">選択してください</option>
+              <option value="app">アプリ開発</option>
+              <option value="webapp">Webアプリ開発</option>
+              <option value="tool">業務効率化ツール</option>
+              <option value="hp">ホームページ制作</option>
+              <option value="ai">AIチャットボット</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="budget">ご予算（目安）</label>
+            <select id="budget" name="budget">
+              <option value="">選択してください</option>
+              <option value="30k">〜30万円</option>
+              <option value="50k">30〜50万円</option>
+              <option value="100k">50〜100万円</option>
+              <option value="over">100万円以上</option>
+              <option value="consult">要相談</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">ご相談内容・メッセージ <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="作りたいもの・解決したい課題をできるだけ詳しくお書きください。" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-submit">送信する</button>
+          <p class="form-note">送信内容は24時間以内に確認し、ご返信いたします。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">AI<span class="logo-accent">Dev</span></span>
+          <p>AIの力で、あなたのアイデアを<br>素早く・確実に形にします。</p>
+        </div>
+        <div class="footer-links">
+          <ul>
+            <li><a href="#services">サービス</a></li>
+            <li><a href="#portfolio">制作事例</a></li>
+            <li><a href="#process">制作の流れ</a></li>
+            <li><a href="#pricing">料金</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIDev. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
