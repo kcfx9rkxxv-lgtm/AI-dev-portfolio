@@ -40,11 +40,23 @@
 
   <!-- ヒーローセクション -->
   <section id="hero">
+    <!-- 背景画像スライダー -->
+    <div class="hero-slider">
+      <div class="slide active" style="background-image: url('images/slide1.png')"></div>
+      <div class="slide" style="background-image: url('images/slide2.png')"></div>
+      <div class="slide" style="background-image: url('images/slide3.png')"></div>
+      <div class="slide" style="background-image: url('images/slide4.png')"></div>
+      <div class="slide-overlay"></div>
+    </div>
     <div class="hero-grid"></div>
-    <div class="hero-orb hero-orb-1"></div>
-    <div class="hero-orb hero-orb-2"></div>
-    <div class="hero-orb hero-orb-3"></div>
     <canvas id="particleCanvas"></canvas>
+    <!-- スライドドット -->
+    <div class="slide-dots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+      <button class="dot" data-index="3"></button>
+    </div>
     <div class="container hero-content">
       <p class="hero-label">AIであなたのアイデアを実現する</p>
       <h1 class="hero-title">

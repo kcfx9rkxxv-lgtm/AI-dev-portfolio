@@ -32,6 +32,36 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
+// ===== 画像スライダー =====
+const slides = document.querySelectorAll('.slide');
+const dots   = document.querySelectorAll('.dot');
+let currentSlide = 0;
+let sliderTimer;
+
+function goToSlide(index) {
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = index;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+
+function nextSlide() {
+  goToSlide((currentSlide + 1) % slides.length);
+}
+
+// 自動再生（5秒ごと）
+sliderTimer = setInterval(nextSlide, 5000);
+
+// ドットクリックで手動切り替え
+dots.forEach(dot => {
+  dot.addEventListener('click', () => {
+    clearInterval(sliderTimer);
+    goToSlide(parseInt(dot.dataset.index));
+    sliderTimer = setInterval(nextSlide, 5000);
+  });
+});
+
 // ===== パーティクルキャンバスアニメーション =====
 const canvas = document.getElementById('particleCanvas');
 const ctx = canvas.getContext('2d');
