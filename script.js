@@ -32,8 +32,92 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
+// ===== パーティクルキャンバスアニメーション =====
+const canvas = document.getElementById('particleCanvas');
+const ctx = canvas.getContext('2d');
+
+function resizeCanvas() {
+  canvas.width  = canvas.offsetWidth;
+  canvas.height = canvas.offsetHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+const PARTICLE_COUNT = 75;
+const MAX_DIST       = 150;
+const particles      = [];
+
+class Particle {
+  constructor() { this.init(); }
+  init() {
+    this.x  = Math.random() * canvas.width;
+    this.y  = Math.random() * canvas.height;
+    this.vx = (Math.random() - 0.5) * 0.45;
+    this.vy = (Math.random() - 0.5) * 0.45;
+    this.r  = Math.random() * 1.8 + 0.8;
+  }
+  update() {
+    this.x += this.vx;
+    this.y += this.vy;
+    if (this.x < 0 || this.x > canvas.width)  this.vx *= -1;
+    if (this.y < 0 || this.y > canvas.height)  this.vy *= -1;
+  }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(0, 212, 255, 0.7)';
+    ctx.fill();
+  }
+}
+
+for (let i = 0; i < PARTICLE_COUNT; i++) particles.push(new Particle());
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // 接続線
+  for (let i = 0; i < particles.length; i++) {
+    for (let j = i + 1; j < particles.length; j++) {
+      const dx   = particles[i].x - particles[j].x;
+      const dy   = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < MAX_DIST) {
+        const alpha = (1 - dist / MAX_DIST) * 0.28;
+        ctx.beginPath();
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = `rgba(0, 212, 255, ${alpha})`;
+        ctx.lineWidth = 0.6;
+        ctx.stroke();
+      }
+    }
+  }
+
+  // パーティクル描画
+  particles.forEach(p => { p.update(); p.draw(); });
+
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// ===== タイプライター（ヒーローラベル） =====
+const heroLabel = document.querySelector('.hero-label');
+if (heroLabel) {
+  const originalText = heroLabel.textContent.trim();
+  heroLabel.textContent = '';
+  heroLabel.style.opacity = '1';
+  let idx = 0;
+  function typeNext() {
+    if (idx < originalText.length) {
+      heroLabel.textContent += originalText[idx++];
+      setTimeout(typeNext, 55);
+    }
+  }
+  setTimeout(typeNext, 600);
+}
+
 // ===== ポートフォリオ フィルター =====
-const filterBtns = document.querySelectorAll('.filter-btn');
+const filterBtns    = document.querySelectorAll('.filter-btn');
 const portfolioCards = document.querySelectorAll('.portfolio-card');
 
 filterBtns.forEach(btn => {
@@ -44,7 +128,7 @@ filterBtns.forEach(btn => {
     portfolioCards.forEach(card => {
       if (filter === 'all' || card.dataset.category === filter) {
         card.classList.remove('hidden');
-        card.style.animation = 'fadeIn .3s ease';
+        card.style.animation = 'fadeIn .35s ease';
       } else {
         card.classList.add('hidden');
       }
@@ -53,11 +137,6 @@ filterBtns.forEach(btn => {
 });
 
 // ===== スクロールアニメーション =====
-const observerOptions = {
-  threshold: 0.1,
-  rootMargin: '0px 0px -40px 0px'
-};
-
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -65,18 +144,17 @@ const observer = new IntersectionObserver((entries) => {
       observer.unobserve(entry.target);
     }
   });
-}, observerOptions);
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
 document.querySelectorAll(
   '.service-card, .portfolio-card, .process-item, .pricing-card, .contact-item'
 ).forEach((el, i) => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(20px)';
-  el.style.transition = `opacity .5s ease ${i * 0.07}s, transform .5s ease ${i * 0.07}s`;
+  el.style.opacity   = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = `opacity .55s ease ${i * 0.06}s, transform .55s ease ${i * 0.06}s`;
   observer.observe(el);
 });
 
-// visible クラスが付いたらスタイルを適用
 const style = document.createElement('style');
 style.textContent = `
   .visible { opacity: 1 !important; transform: translateY(0) !important; }
@@ -95,13 +173,11 @@ contactForm.addEventListener('submit', e => {
   // ここにFormspreeやEmailJSなどのAPIを接続してください
   setTimeout(() => {
     btn.textContent = '送信完了！';
-    btn.style.background = '#22c55e';
-    btn.style.borderColor = '#22c55e';
+    btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
     contactForm.reset();
     setTimeout(() => {
       btn.textContent = '送信する';
       btn.style.background = '';
-      btn.style.borderColor = '';
       btn.disabled = false;
     }, 3000);
   }, 1000);
